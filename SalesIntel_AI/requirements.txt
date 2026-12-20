@@ -1,0 +1,5 @@
+langflow==1.14.1
+pandas==2.3.3
+plotly==7.2.0
+requests==2.34.2
+streamlit==1.68.0

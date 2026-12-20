@@ -1,0 +1,7 @@
+ORDERDATE,PRODUCTLINE,SALES,STATUS
+2026-01-05,Classic Cars,1000,Shipped
+2026-01-10,Motorcycles,2000,Shipped
+2026-01-15,Trucks,500,Cancelled
+2026-02-05,Planes,3000,Shipped
+2026-02-10,Classic Cars,1500,Shipped
+2026-02-15,Motorcycles,700,Cancelled

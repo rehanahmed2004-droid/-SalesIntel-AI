@@ -1,0 +1,29 @@
+DOCUMENT ID: REF-002
+TITLE: Sales Analysis and Reporting Guidelines
+VERSION: 1.0
+
+1. Monthly Trend Analysis
+Compare valid monthly sales to identify growth
+or decline over time.
+
+2. Product-Line Comparison
+Compare sales performance across product categories.
+
+3. Largest Sales Decline
+Identify the product line with the largest negative
+sales variance between the selected months.
+
+4. Visualization
+Use line charts for monthly trends and bar charts
+for product-line comparisons.
+
+5. Market Research
+External market information must include source
+titles and URLs.
+
+6. Reporting
+Distinguish calculated sales results from external
+market information and recommendations.
+
+7. Citation
+Cite REF-002 and the relevant section number.

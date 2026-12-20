@@ -1,0 +1,32 @@
+DOCUMENT ID: REF-001
+TITLE: Sales Metrics and Calculation Rules
+VERSION: 1.0
+
+1. Valid Sales
+Only orders with STATUS equal to Shipped are included.
+
+2. Cancelled Orders
+Cancelled orders must be excluded from sales calculations.
+
+3. Monthly Sales
+Sum valid SALES amounts by calendar month using ORDERDATE.
+
+4. Sales Variance
+Current Month Sales - Previous Month Sales.
+
+5. Percentage Change
+(Sales Variance / Previous Month Sales) * 100.
+If previous month sales are zero, report not applicable.
+
+6. Product-Line Performance
+Group valid sales according to PRODUCTLINE.
+
+7. Currency
+All sample sales amounts are in USD.
+
+8. Data Accuracy
+Report missing or invalid data.
+Never invent sales figures.
+
+9. Citation
+Cite REF-001 and the relevant section number.

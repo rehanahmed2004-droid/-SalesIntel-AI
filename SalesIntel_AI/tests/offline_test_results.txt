@@ -1,0 +1,14 @@
+test_changed_data (__main__.Tests.test_changed_data) ... ok
+test_column_missing (__main__.Tests.test_column_missing) ... ok
+test_month_missing (__main__.Tests.test_month_missing) ... ok
+test_monthly (__main__.Tests.test_monthly) ... ok
+test_no_key (__main__.Tests.test_no_key) ... ok
+test_product_decline (__main__.Tests.test_product_decline) ... ok
+test_profit_missing (__main__.Tests.test_profit_missing) ... ok
+test_search (__main__.Tests.test_search) ... ok
+test_search_failure (__main__.Tests.test_search_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.005s
+
+OK
